@@ -1,0 +1,23 @@
+# Data (real print run data -- not code, doesn't belong in version control)
+print/
+print103/
+drive_structure.csv
+drive_structure.txt
+
+# Old flat-file versions, superseded by the printcrawler/ package
+/parser.py
+/file_crawler.py
+/test.py
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Editor / OS
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
